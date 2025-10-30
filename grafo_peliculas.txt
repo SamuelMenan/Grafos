@@ -1,0 +1,25 @@
+=== PELÍCULAS (NODOS) ===
+ ID  | Título           | Género          | Director           | Año
+ P1  | Inception        | Ciencia Ficción | Christopher Nolan  | 2010
+ P2  | Interstellar     | Ciencia Ficción | Christopher Nolan  | 2014
+ P3  | Tenet            | Ciencia Ficción | Christopher Nolan  | 2020
+ P4  | Titanic          | Romance         | James Cameron      | 1997
+ P5  | Avatar           | Ciencia Ficción | James Cameron      | 2009
+ P6  | La La Land       | Musical         | Damien Chazelle    | 2016
+ P7  | Whiplash         | Drama           | Damien Chazelle    | 2014
+ P8  | The Dark Knight  | Acción          | Christopher Nolan  | 2008
+ P9  | The Prestige     | Misterio        | Christopher Nolan  | 2006
+ P10 | The Notebook     | Romance         | Nick Cassavetes    | 2004
+
+=== CONEXIONES (ARISTAS) ===
+ Fuente | Destino | Tipo_de_conexión | Peso
+ P1 | P2 | Mismo director | 0.9
+ P1 | P3 | Mismo director | 0.9
+ P2 | P3 | Mismo director | 0.9
+ P4 | P5 | Mismo director | 0.8
+ P6 | P7 | Mismo director | 0.85
+ P1 | P5 | Mismo género | 0.7
+ P2 | P5 | Mismo género | 0.8
+ P8 | P9 | Mismo director | 0.9
+ P4 | P10 | Mismo género | 0.75
+ P1 | P8 | Mismo director | 0.85
